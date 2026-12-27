@@ -35,7 +35,7 @@ jobs:
       - if: runner.os != 'Windows'
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0"
+          ruby-version: "4.1"
 
       # The live-gem oracle wants the real library, not just an interpreter.
       - if: runner.os != 'Windows'
